@@ -48,21 +48,26 @@
   "workouts_p": "21 trainingen: duurroeien, intervallen, sprints, piramide, slagfrequentieladder, WOD's in CrossFit-stijl met burpees of wall balls en tests over 500 m, 1k, 2k, 5k en 30 minuten.",
   "trio": [
     ["21 trainingen", "Van 20 minuten duurroeien tot een 2k-test.", "Lijst met zware trainingen: intervallen, sprints en WOD's."],
-    ["Vier programma's", "Elk vier weken, op het tempo van je eigen 2k. Elk eindigt met een 2k-test.", "Het programma Opbouw: week 1 klaar, volgende dag gemarkeerd."],
+    ["Negen programma's", "Van je eerste 10.000 m tot een snellere 2k, elk twee tot zes weken. Het eerste is gratis.", "Het programma Opbouw: week 1 klaar, volgende dag gemarkeerd."],
     ["Trainingseditor", "Intervallen, rust en oefeningen naast de roeimachine. Deel als link of QR-code.", "Trainingseditor met roei-intervallen en wall balls."]
   ],
   "programs": [
+    ["Eerste 10.000 m", "Gratis begin"],
     ["Fundament", "Begin met roeien"],
     ["Opbouw", "Meer volume"],
     ["Piek", "Op naar een 2k"],
-    ["CrossFit Engine", "Conditie voor de box"]
+    ["CrossFit Engine", "Conditie voor de box"],
+    ["2k in 6 weken", "Van test tot test"],
+    ["5k en 30 minuten", "De lange tests"],
+    ["1000 m voor Hyrox", "Roeien in de wedstrijd"],
+    ["Terug na een pauze", "Rustig terug"]
   ],
   "progress_label": "Voortgang",
   "progress_h2": "Zie het optellen.",
   "progress_feats": [
     ["Weekdoel in meters", "en een reeks van weken."],
     ["Een 2k-schatting,", "tempotrend en dezelfde training door de tijd."],
-    ["Elke sessie", "met splits, hartslag en vermogen, per interval."],
+    ["Elke sessie", "met splits, score voor tempoverdeling, hartslag en vermogen, per interval."],
     ["Persoonlijke records,", "automatisch gevonden in elke sessie:"]
   ],
   "records_aria": "Recordafstanden en -tijden",
@@ -96,9 +101,9 @@
   "table": [
     ["Verbinding met roeimachine en hartslag, trainingsscherm, pacer, gesproken aanwijzingen", "y", "y"],
     ["Trainingen", "5 en vrij roeien<small>20 min duur, 10 × 1 min, 4 × 500 m, AMRAP 20, 2k-test</small>", "Alle 21"],
-    ["Programma's", "n", "4"],
+    ["Programma's", "Eerste 10.000 m", "Alle 9"],
     ["Trainingseditor en intervalgenerator", "n", "y"],
-    ["Geschiedenis, weekdoel, herinneringen, Health Connect, Garmin-horloge", "y", "y"],
+    ["Geschiedenis, weekdoel, startscherm-widget, herinneringen, Health Connect, Garmin-horloge", "y", "y"],
     ["Ghost, persoonlijke records, voortgangsgrafieken, 2k-schatting", "n", "y"],
     ["Trainen op vermogen (FTP, vermogenszones)", "n", "y"],
     ["FIT- en CSV-export", "y", "y"],

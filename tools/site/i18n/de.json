@@ -48,21 +48,26 @@
   "workouts_p": "21 Workouts: Grundlagenausdauer, Intervalle, Sprints, Pyramide, Frequenzleiter, WODs im CrossFit-Stil mit Burpees oder Wall Balls sowie Tests über 500 m, 1k, 2k, 5k und 30 Minuten.",
   "trio": [
     ["21 Workouts", "Von 20 Minuten locker bis zum 2k-Test.", "Liste harter Workouts: Intervalle, Sprints und WODs."],
-    ["Vier Programme", "Je vier Wochen, im Tempo deiner eigenen 2k. Jedes endet mit einem 2k-Test.", "Das Programm Aufbau: Woche 1 erledigt, nächster Tag markiert."],
+    ["Neun Programme", "Von den ersten 10.000 m bis zur schnelleren 2k, je zwei bis sechs Wochen. Das erste ist kostenlos.", "Das Programm Aufbau: Woche 1 erledigt, nächster Tag markiert."],
     ["Workout-Editor", "Intervalle, Pausen und Übungen abseits des Rudergeräts. Teilen als Link oder QR-Code.", "Workout-Editor mit Ruderintervallen und Wall Balls."]
   ],
   "programs": [
+    ["Die ersten 10.000 m", "Kostenloser Einstieg"],
     ["Fundament", "Einstieg ins Rudern"],
     ["Aufbau", "Mehr Umfang"],
     ["Höhepunkt", "2k auf Zeit"],
-    ["CrossFit Engine", "Kondition für die Box"]
+    ["CrossFit Engine", "Kondition für die Box"],
+    ["2k in 6 Wochen", "Von Test zu Test"],
+    ["5k und 30 Minuten", "Die langen Tests"],
+    ["1000 m für Hyrox", "Rudern im Rennen"],
+    ["Zurück nach der Pause", "Sanfter Wiedereinstieg"]
   ],
   "progress_label": "Fortschritt",
   "progress_h2": "Sieh, wie es sich summiert.",
   "progress_feats": [
     ["Wochenziel in Metern", "und eine Serie von Wochen."],
     ["Eine 2k-Prognose,", "Tempoverlauf und dasselbe Workout im Verlauf."],
-    ["Jede Einheit", "mit Splits, Herzfrequenz und Leistung, pro Intervall."],
+    ["Jede Einheit", "mit Splits, Bewertung der Renneinteilung, Herzfrequenz und Leistung, pro Intervall."],
     ["Persönliche Rekorde,", "automatisch in jeder Einheit gefunden:"]
   ],
   "records_aria": "Rekorddistanzen und -zeiten",
@@ -96,9 +101,9 @@
   "table": [
     ["Verbindung zu Rudergerät und Herzfrequenz, Trainingsbildschirm, Pacer, Sprachansagen", "y", "y"],
     ["Workouts", "5 und freies Rudern<small>20 min locker, 10 × 1 min, 4 × 500 m, AMRAP 20, 2k-Test</small>", "Alle 21"],
-    ["Programme", "n", "4"],
+    ["Programme", "Die ersten 10.000 m", "Alle 9"],
     ["Workout-Editor und Intervall-Generator", "n", "y"],
-    ["Verlauf, Wochenziel, Erinnerungen, Health Connect, Garmin-Uhr", "y", "y"],
+    ["Verlauf, Wochenziel, Startbildschirm-Widget, Erinnerungen, Health Connect, Garmin-Uhr", "y", "y"],
     ["Geisterboot, persönliche Rekorde, Fortschrittsdiagramme, 2k-Prognose", "n", "y"],
     ["Training nach Leistung (FTP, Leistungszonen)", "n", "y"],
     ["FIT- und CSV-Export", "y", "y"],

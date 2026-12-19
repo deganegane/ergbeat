@@ -48,21 +48,26 @@
   "workouts_p": "21 allenamenti: fondo, intervalli, sprint, piramide, scala di cadenza, WOD in stile CrossFit con burpees o wall ball, e test su 500 m, 1k, 2k, 5k e 30 minuti.",
   "trio": [
     ["21 allenamenti", "Da 20 minuti di fondo a un test sui 2k.", "Elenco di allenamenti duri: intervalli, sprint e WOD."],
-    ["Quattro programmi", "Quattro settimane ciascuno, con il passo del tuo 2k. Ognuno finisce con un test sui 2k.", "Il programma Costruzione: settimana 1 completata, giorno successivo evidenziato."],
+    ["Nove programmi", "Dai primi 10.000 m a un 2k più veloce, da due a sei settimane ciascuno. Il primo è gratis.", "Il programma Costruzione: settimana 1 completata, giorno successivo evidenziato."],
     ["Editor di allenamenti", "Intervalli, recuperi ed esercizi fuori dal vogatore. Condividilo con un link o un codice QR.", "Editor di allenamenti con intervalli al vogatore e wall ball."]
   ],
   "programs": [
+    ["Primi 10.000 m", "Inizio gratis"],
     ["Fondamenta", "Inizia a vogare"],
     ["Costruzione", "Più volume"],
     ["Picco", "Punta al 2k"],
-    ["Motore CrossFit", "Condizionamento per il box"]
+    ["Motore CrossFit", "Condizionamento per il box"],
+    ["2k in 6 settimane", "Da test a test"],
+    ["5k e 30 minuti", "I test lunghi"],
+    ["1000 m per Hyrox", "Il vogatore in gara"],
+    ["Ritorno dopo una pausa", "Rientro graduale"]
   ],
   "progress_label": "Progressi",
   "progress_h2": "Guarda come si sommano.",
   "progress_feats": [
     ["Obiettivo settimanale in metri", "e una serie di settimane consecutive."],
     ["Una stima del 2k,", "andamento del passo e lo stesso allenamento nel tempo."],
-    ["Ogni sessione", "con parziali, frequenza cardiaca e potenza, per intervallo."],
+    ["Ogni sessione", "con parziali, punteggio del passo, frequenza cardiaca e potenza, per intervallo."],
     ["Record personali,", "trovati in automatico in ogni sessione:"]
   ],
   "records_aria": "Distanze e tempi record",
@@ -96,9 +101,9 @@
   "table": [
     ["Collegamento di vogatore e cardio, schermata di allenamento, pacer, indicazioni vocali", "y", "y"],
     ["Allenamenti", "5 e voga libera<small>20 min di fondo, 10 × 1 min, 4 × 500 m, AMRAP 20, test 2k</small>", "Tutti i 21"],
-    ["Programmi", "n", "4"],
+    ["Programmi", "Primi 10.000 m", "Tutti i 9"],
     ["Editor di allenamenti e generatore di intervalli", "n", "y"],
-    ["Cronologia, obiettivo settimanale, promemoria, Health Connect, orologio Garmin", "y", "y"],
+    ["Cronologia, obiettivo settimanale, widget per la Home, promemoria, Health Connect, orologio Garmin", "y", "y"],
     ["Fantasma, record personali, grafici dei progressi, stima del 2k", "n", "y"],
     ["Allenamento a potenza (FTP, zone di potenza)", "n", "y"],
     ["Esportazione FIT e CSV", "y", "y"],

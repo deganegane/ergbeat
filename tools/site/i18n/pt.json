@@ -48,21 +48,26 @@
   "workouts_p": "21 treinos: contínuo, intervalados, sprints, pirâmide, escada de frequência, WODs estilo CrossFit com burpees ou wall balls e testes de 500 m, 1k, 2k, 5k e 30 minutos.",
   "trio": [
     ["21 treinos", "De 20 minutos contínuos a um teste de 2k.", "Lista de treinos pesados: intervalados, sprints e WODs."],
-    ["Quatro programas", "Quatro semanas cada, no ritmo do seu próprio 2k. Todos terminam com um teste de 2k.", "O programa Construção: semana 1 concluída, próximo dia destacado."],
+    ["Nove programas", "Dos primeiros 10.000 m a um 2k mais rápido, de duas a seis semanas cada. O primeiro é grátis.", "O programa Construção: semana 1 concluída, próximo dia destacado."],
     ["Editor de treinos", "Intervalos, descansos e exercícios fora do remo. Compartilhe por link ou QR code.", "Editor de treinos com intervalos de remo e wall balls."]
   ],
   "programs": [
+    ["Primeiros 10.000 m", "Começo grátis"],
     ["Fundamentos", "Comece a remar"],
     ["Construção", "Mais volume"],
     ["Pico", "Rumo ao 2k"],
-    ["Motor CrossFit", "Condicionamento para o box"]
+    ["Motor CrossFit", "Condicionamento para o box"],
+    ["2k em 6 semanas", "De teste a teste"],
+    ["5k e 30 minutos", "Os testes longos"],
+    ["1000 m para Hyrox", "O remo da prova"],
+    ["Volta depois de uma pausa", "Volta leve"]
   ],
   "progress_label": "Progresso",
   "progress_h2": "Veja tudo se somar.",
   "progress_feats": [
     ["Meta semanal em metros", "e uma sequência de semanas."],
     ["Uma estimativa de 2k,", "tendência de ritmo e o mesmo treino comparado ao longo do tempo."],
-    ["Cada sessão", "com parciais, frequência cardíaca e potência, por intervalo."],
+    ["Cada sessão", "com parciais, nota de ritmo, frequência cardíaca e potência, por intervalo."],
     ["Recordes pessoais,", "encontrados automaticamente em cada sessão:"]
   ],
   "records_aria": "Distâncias e tempos recorde",
@@ -96,9 +101,9 @@
   "table": [
     ["Conexão do remo e da frequência cardíaca, tela de treino, marcador, comandos de voz", "y", "y"],
     ["Treinos", "5 e remada livre<small>20 min contínuo, 10 × 1 min, 4 × 500 m, AMRAP 20, teste de 2k</small>", "Todos os 21"],
-    ["Programas", "n", "4"],
+    ["Programas", "Primeiros 10.000 m", "Todos os 9"],
     ["Editor de treinos e gerador de intervalos", "n", "y"],
-    ["Histórico, meta semanal, lembretes, Health Connect, relógio Garmin", "y", "y"],
+    ["Histórico, meta semanal, widget da tela inicial, lembretes, Health Connect, relógio Garmin", "y", "y"],
     ["Fantasma, recordes pessoais, gráficos de progresso, estimativa de 2k", "n", "y"],
     ["Treino por potência (FTP, zonas de potência)", "n", "y"],
     ["Exportação FIT e CSV", "y", "y"],

@@ -48,21 +48,26 @@
   "workouts_p": "21 workouts: steady state, intervals, sprints, pyramid, rate ladder, CrossFit-style WODs with burpees or wall balls, and 500 m, 1k, 2k, 5k and 30-minute tests.",
   "trio": [
     ["21 workouts", "From 20 minutes steady to a 2k test.", "List of hard workouts: intervals, sprints and WODs."],
-    ["Four programs", "Four weeks each, paced from your own 2k. Every one ends with a 2k test.", "The Build program: week 1 done, next day highlighted."],
+    ["Nine programs", "From your first 10,000 m to a faster 2k, two to six weeks each. The first one is free.", "The Build program: week 1 done, next day highlighted."],
     ["Workout editor", "Intervals, rests and exercises off the rower. Share as a link or QR code.", "Workout editor with rowing intervals and wall balls."]
   ],
   "programs": [
+    ["First 10,000 m", "Free start"],
     ["Foundations", "Start rowing"],
     ["Build", "More volume"],
     ["Peak", "Race a 2k"],
-    ["CrossFit Engine", "Box conditioning"]
+    ["CrossFit Engine", "Box conditioning"],
+    ["2k in 6 weeks", "Test to test"],
+    ["5k and 30 minutes", "The long tests"],
+    ["1000 m for Hyrox", "The race row"],
+    ["Back after a break", "Easy return"]
   ],
   "progress_label": "Progress",
   "progress_h2": "See it add up.",
   "progress_feats": [
     ["Weekly distance goal", "and a streak of weeks."],
     ["A 2k estimate,", "pace trend and the same workout compared over time."],
-    ["Every session", "with splits, heart rate and power, per interval."],
+    ["Every session", "with splits, a pacing score, heart rate and power, per interval."],
     ["Personal records,", "found automatically in every session:"]
   ],
   "records_aria": "Record distances and times",
@@ -96,9 +101,9 @@
   "table": [
     ["Rower and heart-rate connection, workout screen, pacer, voice cues", "y", "y"],
     ["Workouts", "5 and free row<small>20 min steady, 10 × 1 min, 4 × 500 m, AMRAP 20, 2k test</small>", "All 21"],
-    ["Programs", "n", "4"],
+    ["Programs", "First 10,000 m", "All 9"],
     ["Workout editor and interval generator", "n", "y"],
-    ["History, weekly goal, reminders, Health Connect, Garmin watch", "y", "y"],
+    ["History, weekly goal, home-screen widget, reminders, Health Connect, Garmin watch", "y", "y"],
     ["Ghost, personal records, progress charts, 2k estimate", "n", "y"],
     ["Power training (FTP, power zones)", "n", "y"],
     ["FIT and CSV export", "y", "y"],

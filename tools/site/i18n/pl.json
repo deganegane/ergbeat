@@ -48,21 +48,26 @@
   "workouts_p": "21 treningów: wiosłowanie ciągłe, interwały, sprinty, piramida, drabinka tempa, WOD-y w stylu CrossFit z burpees lub wall ballami oraz testy na 500 m, 1k, 2k, 5k i 30 minut.",
   "trio": [
     ["21 treningów", "Od 20 minut ciągłego wiosłowania do testu na 2k.", "Lista ciężkich treningów: interwały, sprinty i WOD-y."],
-    ["Cztery programy", "Po cztery tygodnie, w tempie z twojego 2k. Każdy kończy się testem na 2k.", "Program Budowa: tydzień 1 zaliczony, następny dzień wyróżniony."],
+    ["Dziewięć programów", "Od pierwszych 10 000 m do szybszego 2k, od dwóch do sześciu tygodni każdy. Pierwszy jest za darmo.", "Program Budowa: tydzień 1 zaliczony, następny dzień wyróżniony."],
     ["Edytor treningów", "Interwały, przerwy i ćwiczenia poza ergometrem. Udostępnij linkiem lub kodem QR.", "Edytor treningów z interwałami wiosłowania i wall ballami."]
   ],
   "programs": [
+    ["Pierwsze 10 000 m", "Darmowy start"],
     ["Fundamenty", "Początek wiosłowania"],
     ["Budowa", "Większa objętość"],
     ["Szczyt", "Cel: 2k"],
-    ["Silnik CrossFit", "Kondycja do boxa"]
+    ["Silnik CrossFit", "Kondycja do boxa"],
+    ["2k w 6 tygodni", "Od testu do testu"],
+    ["5k i 30 minut", "Długie testy"],
+    ["1000 m pod Hyrox", "Wiosłowanie w zawodach"],
+    ["Powrót po przerwie", "Łagodny powrót"]
   ],
   "progress_label": "Postępy",
   "progress_h2": "Zobacz, jak to się sumuje.",
   "progress_feats": [
     ["Tygodniowy cel w metrach", "i seria kolejnych tygodni."],
     ["Szacowany wynik na 2k,", "trend splitu i ten sam trening w czasie."],
-    ["Każdy trening", "ze splitami, tętnem i mocą, dla każdego interwału."],
+    ["Każdy trening", "ze splitami, oceną rozkładu tempa, tętnem i mocą, dla każdego interwału."],
     ["Rekordy osobiste,", "wykrywane automatycznie w każdym treningu:"]
   ],
   "records_aria": "Rekordowe dystanse i czasy",
@@ -96,9 +101,9 @@
   "table": [
     ["Połączenie z ergometrem i pulsometrem, ekran treningu, pacer, komunikaty głosowe", "y", "y"],
     ["Treningi", "5 i wolne wiosłowanie<small>20 min ciągle, 10 × 1 min, 4 × 500 m, AMRAP 20, test 2k</small>", "Wszystkie 21"],
-    ["Programy", "n", "4"],
+    ["Programy", "Pierwsze 10 000 m", "Wszystkie 9"],
     ["Edytor treningów i generator interwałów", "n", "y"],
-    ["Historia, cel tygodniowy, przypomnienia, Health Connect, zegarek Garmin", "y", "y"],
+    ["Historia, cel tygodniowy, widżet na ekran główny, przypomnienia, Health Connect, zegarek Garmin", "y", "y"],
     ["Duch, rekordy osobiste, wykresy postępów, szacowany wynik na 2k", "n", "y"],
     ["Trening mocy (FTP, strefy mocy)", "n", "y"],
     ["Eksport FIT i CSV", "y", "y"],

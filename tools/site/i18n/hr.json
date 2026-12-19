@@ -48,21 +48,26 @@
   "workouts_p": "21 trening: ravnomjerno veslanje, intervali, sprintovi, piramida, ljestve tempa, WOD-ovi u CrossFit stilu s burpeejima ili wall ballovima te testovi na 500 m, 1k, 2k, 5k i 30 minuta.",
   "trio": [
     ["21 trening", "Od 20 minuta ravnomjerno do testa na 2k.", "Popis teških treninga: intervali, sprintovi i WOD-ovi."],
-    ["Četiri programa", "Po četiri tjedna, s tempom iz tvog 2k. Svaki završava testom na 2k.", "Program Izgradnja: prvi tjedan gotov, sljedeći dan označen."],
+    ["Devet programa", "Od prvih 10 000 m do bržeg 2k, po dva do šest tjedana. Prvi je besplatan.", "Program Izgradnja: prvi tjedan gotov, sljedeći dan označen."],
     ["Editor treninga", "Intervali, odmori i vježbe izvan veslača. Podijeli ga kao link ili QR kod.", "Editor treninga s intervalima veslanja i wall ballovima."]
   ],
   "programs": [
+    ["Prvih 10 000 m", "Besplatan početak"],
     ["Temelji", "Početak veslanja"],
     ["Izgradnja", "Više volumena"],
     ["Vrhunac", "Utrka na 2k"],
-    ["CrossFit kondicija", "Kondicija za box"]
+    ["CrossFit kondicija", "Kondicija za box"],
+    ["2k u 6 tjedana", "Od testa do testa"],
+    ["5k i 30 minuta", "Dugi testovi"],
+    ["1000 m za Hyrox", "Veslanje u utrci"],
+    ["Povratak nakon pauze", "Lagani povratak"]
   ],
   "progress_label": "Napredak",
   "progress_h2": "Gledaj kako se zbraja.",
   "progress_feats": [
     ["Tjedni cilj u metrima", "i niz uzastopnih tjedana."],
     ["Procjena 2k,", "trend tempa i isti trening uspoređen kroz vrijeme."],
-    ["Svaki trening", "sa splitom, pulsom i snagom, po intervalima."],
+    ["Svaki trening", "sa splitom, ocjenom tempa, pulsom i snagom, po intervalima."],
     ["Osobni rekordi,", "sami se pronalaze u svakom treningu:"]
   ],
   "records_aria": "Rekordne udaljenosti i vremena",
@@ -96,9 +101,9 @@
   "table": [
     ["Spajanje veslača i pulsa, ekran treninga, pacer, glasovne upute", "y", "y"],
     ["Treninzi", "5 i slobodno veslanje<small>20 min ravnomjerno, 10 × 1 min, 4 × 500 m, AMRAP 20, 2k test</small>", "Svih 21"],
-    ["Programi", "n", "4"],
+    ["Programi", "Prvih 10 000 m", "Svih 9"],
     ["Editor treninga i generator intervala", "n", "y"],
-    ["Povijest, tjedni cilj, podsjetnici, Health Connect, Garmin sat", "y", "y"],
+    ["Povijest, tjedni cilj, widget za početni zaslon, podsjetnici, Health Connect, Garmin sat", "y", "y"],
     ["Duh, osobni rekordi, grafovi napretka, procjena 2k", "n", "y"],
     ["Trening sa snagom (FTP, zone snage)", "n", "y"],
     ["Izvoz u FIT i CSV", "y", "y"],

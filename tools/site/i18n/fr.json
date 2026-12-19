@@ -48,21 +48,26 @@
   "workouts_p": "21 séances : endurance, intervalles, sprints, pyramide, échelle de cadence, WOD façon CrossFit avec burpees ou wall balls, et tests sur 500 m, 1k, 2k, 5k et 30 minutes.",
   "trio": [
     ["21 séances", "De 20 minutes en endurance à un test sur 2k.", "Liste de séances difficiles : intervalles, sprints et WOD."],
-    ["Quatre programmes", "Quatre semaines chacun, à l'allure de ton propre 2k. Chacun se termine par un test sur 2k.", "Le programme Construction : semaine 1 terminée, jour suivant mis en avant."],
+    ["Neuf programmes", "De tes premiers 10 000 m à un 2k plus rapide, de deux à six semaines chacun. Le premier est gratuit.", "Le programme Construction : semaine 1 terminée, jour suivant mis en avant."],
     ["Éditeur de séances", "Intervalles, récupérations et exercices hors rameur. Partage par lien ou QR code.", "Éditeur de séances avec intervalles de rameur et wall balls."]
   ],
   "programs": [
+    ["Premiers 10 000 m", "Début gratuit"],
     ["Fondations", "Débuter l'aviron"],
     ["Construction", "Plus de volume"],
     ["Sommet", "Viser un 2k"],
-    ["Moteur CrossFit", "Condition pour la box"]
+    ["Moteur CrossFit", "Condition pour la box"],
+    ["2k en 6 semaines", "D'un test à l'autre"],
+    ["5k et 30 minutes", "Les tests longs"],
+    ["1000 m pour Hyrox", "Le rameur en course"],
+    ["Reprise après une pause", "Reprise en douceur"]
   ],
   "progress_label": "Progression",
   "progress_h2": "Regarde les mètres s'additionner.",
   "progress_feats": [
     ["Objectif hebdomadaire en mètres", "et une série de semaines."],
     ["Une estimation du 2k,", "la tendance d'allure et la même séance comparée dans le temps."],
-    ["Chaque séance", "avec temps intermédiaires, fréquence cardiaque et puissance, par intervalle."],
+    ["Chaque séance", "avec temps intermédiaires, note de gestion d'allure, fréquence cardiaque et puissance, par intervalle."],
     ["Records personnels,", "repérés automatiquement à chaque séance :"]
   ],
   "records_aria": "Distances et temps de record",
@@ -96,9 +101,9 @@
   "table": [
     ["Connexion du rameur et du cardio, écran de séance, pacer, annonces vocales", "y", "y"],
     ["Séances", "5 et séance libre<small>20 min endurance, 10 × 1 min, 4 × 500 m, AMRAP 20, test 2k</small>", "Les 21"],
-    ["Programmes", "n", "4"],
+    ["Programmes", "Premiers 10 000 m", "Les 9"],
     ["Éditeur de séances et générateur d'intervalles", "n", "y"],
-    ["Historique, objectif hebdomadaire, rappels, Health Connect, montre Garmin", "y", "y"],
+    ["Historique, objectif hebdomadaire, widget d'écran d'accueil, rappels, Health Connect, montre Garmin", "y", "y"],
     ["Fantôme, records personnels, graphiques de progression, estimation du 2k", "n", "y"],
     ["Entraînement en puissance (FTP, zones de puissance)", "n", "y"],
     ["Export FIT et CSV", "y", "y"],
